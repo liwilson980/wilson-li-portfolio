@@ -23,7 +23,7 @@
 - **Metrics and attribution:** Homepage metrics and HP/AmEx attribution assertions passed.
 - **Links and metadata:** Working-link and AI-page metadata assertions passed.
 - **Source safety:** Verified no `$60M`, public placeholders, resume or phone references, or broken links.
-- **Security/deployment:** No security audit or deployment was performed. Git commit unavailable.
+- **Security/deployment:** No security audit or deployment was performed. GitHub commit `d4a0d1a` published to `main`.
 - **Latest verification:** `node --check script.js` passed. The final keyboard/CSS checks and route smoke tests for the most recent fix are incomplete.
 
 ## Risks and blockers
@@ -52,6 +52,6 @@
 
 ## Recent milestone
 
-- **What changed:** Slice 7 responsive updates were saved in `script.js` and `styles.css`; JavaScript syntax passed.
-- **Remaining work:** Final review/verification of Slice 7, then release checks. No deployment or commit was made.
+- **What changed:** Slice 7 responsive updates were saved in `script.js` and `styles.css`; JavaScript syntax passed. Portfolio files were published to GitHub in commit `d4a0d1a`.
+- **Remaining work:** Final review/verification of Slice 7, then release checks. No deployment was made.
 - **Key decision question:** None while paused. Before public release, an approved phone-sanitized resume PDF is still required.
